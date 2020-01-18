@@ -1,3 +1,14 @@
-Welcome to the 16.7-tecBOT wiki!
+Welcome to the tec-BOT wiki!
 
-A tecBOT version of A.W.E.SO.M.-O (South Park). No need for Cartman. Install tecBRAIN into the head with green bug eyed alien face. Eyes are lens covered ADNS2610, ears are condenser mic+ADC, lips are 8x8 LED Matrix for emojis or images. Speech through SPO256, Intelligence developed with learning AI Forth code, electroencephalography, tecAPUS, tecBRAIN and IO interconnect.
+A massive project to make tecBOT, based A.W.E.SO.M.-O with the following
+
+* tec-BRAIN 
+* tec-AI, Forth code intelligence 
+* tec-APUS for AI
+* tec-SPEECH for voice
+* tec8x8 for lips, emojis and images
+* tec-IO 
+* tec-LACE for electroencephalography
+* Green bug eyed alien face
+* tecEYE, pair of ADNS2610 eyes
+* tecEAR, pair of condenser mic ears
