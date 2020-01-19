@@ -5,7 +5,8 @@ A massive project to make tecBOT, based A.W.E.SO.M.-O with the following
 * tec-BRAIN 
 * tec-AI, Forth code intelligence 
 * tec-APUS for AI
-* tec-SPEECH
+* tec-SPEECH, to spkr and 
+* tec-ARC-SKR, extra sound
 * tec8x8 for lips, emojis and images
 * tec-IO 
 * tec-LACE for electroencephalography
