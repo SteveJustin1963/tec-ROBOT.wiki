@@ -5,10 +5,11 @@ A massive project to make tecBOT, based A.W.E.SO.M.-O with the following
 * tec-BRAIN 
 * tec-AI, Forth code intelligence 
 * tec-APUS for AI
-* tec-SPEECH for voice
+* tec-SPEECH
 * tec8x8 for lips, emojis and images
 * tec-IO 
 * tec-LACE for electroencephalography
 * Green bug eyed alien face
 * tecEYE, pair of ADNS2610 eyes
+* tec-ROR
 * tecEAR, pair of condenser mic ears
