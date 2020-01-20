@@ -1,6 +1,8 @@
 Welcome to the tec-BOT wiki!
 
-A massive project to make tecBOT, based A.W.E.SO.M.-O with the following
+A massive project to make tecBOT, a box robot simialr to A.W.E.SO.M.-O 
+
+## Parts
 
 * tec-BRAIN 
 * tec-AI, Forth code intelligence 
