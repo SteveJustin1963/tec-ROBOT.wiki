@@ -4,15 +4,14 @@
 ## Introduction 
 
 ## Observe and Question 
-There are enough addons to make a robot.
+Are there enough addons to make a robot now? Never!
 
 ## Theory - testable
 
 ## Prediction
 
 ## Method 
-### Parts
-
+All thes parts have to work before this project comes together, lol
 * tec-BRAIN 
 * tec-IO, talks to outside world via interfaces
 * tec-AI, Forth code intelligence 
@@ -26,7 +25,7 @@ There are enough addons to make a robot.
 * tec-ROR, real time object recognition
 * tec-EAR, pair of ears using condenser mic and ADC
 
-## Test
+## Test Journal
 
 ## Report, figures, tables
 
