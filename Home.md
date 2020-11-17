@@ -39,4 +39,8 @@ All thes parts have to work before this project comes together, lol
 
 ## References
 
+https://www.instructables.com/Multipurpose-Mobile-Manipulator-Mk-1/
+
+
+
 ## Iterate, new hypotheses or predictions
