@@ -622,4 +622,35 @@ Given that your robot has 6 motors for the legs, 6 motors for the arms, and 2 mo
 - **Ultrasonic Sensor**: HC-SR04.
 - **Potentiometers**: 10kΩ.
 
+/
+# count of all the GPIO pins it was trying to use:
+
+1. **Motor Pins**: 
+   - Legs: 6 pins (2, 3, 4, 5, 6, 7)
+   - Arms: 6 pins (8, 9, 10, 11, 12, 13)
+   - Head: 2 pins (A0, A1)
+
+2. **Sensor Pins**:
+   - IR LED: 1 pin (A2)
+   - IR Photodiode: 1 pin (A3)
+   - Ultrasonic Trigger: 1 pin (2, which overlapped with a leg pin)
+   - Ultrasonic Echo: 1 pin (3, which overlapped with a leg pin)
+
+3. **Potentiometer Pins**:
+   - Legs: 6 pins (A4, A5, A6, A7, A8, A9)
+   - Arms: 6 pins (A10, A11, A12, A13, A14, A15)
+   - Head: 2 pins (A16, A17, which don't exist on standard Arduino boards)
+
+In total, your original code needed:
+- 14 digital pins (2-13 for motors, plus 2 for ultrasonic that overlapped)
+- 18 analog pins (A0-A17)
+
+This is actually more pins than even an Arduino Mega has available (which has 54 digital I/O pins and 16 analog inputs). The biggest issue was with pins A16 and A17, which don't exist on any standard Arduino board, and the overlapping assignments for pins 2 and 3.
+
+The fixed version I provided adjusts the pin assignments to avoid these conflicts and works within the limitations of Arduino boards.
+
+
+/
+# stacking ardunio megas to get the gpio count up.
  
+
