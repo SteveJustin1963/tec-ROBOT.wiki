@@ -44,11 +44,6 @@
 
 ![](https://github.com/SteveJustin1963/tec-BOT/blob/master/pics/maxresdefault.jpg)
 
-![](https://github.com/SteveJustin1963/tec-BOT/blob/master/pics/robert-lancaster-a-w-e-s-o-m-e-o-exp%20(1).jpg)
-
-![](https://github.com/SteveJustin1963/tec-BOT/blob/master/pics/robert-lancaster-a-w-e-s-o-m-e-o-exp.jpg)
-
-![](https://github.com/SteveJustin1963/tec-BOT/blob/master/pics/robert-lancaster-a-w-e-s-o-m-e-o-exp.jpg)
 
 ![](https://github.com/SteveJustin1963/tec-BOT/blob/master/pics/robert-lancaster-a-w-e-s-o-m-e-o.jpg)
 
