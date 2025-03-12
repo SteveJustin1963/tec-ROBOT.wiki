@@ -462,7 +462,8 @@ void loop() {
 - Ensure that the pin assignments match your hardware setup. If you are using a different microcontroller or board, the pin numbers might differ.
 - Double-check the connections to ensure that the components are properly wired to the specified GPIO pins.
 
-# components and their corresponding GPIO pins, along with suggested part numbers for common suppliers like Amazon, AliExpress, or Digi-Key. These part numbers are examples and can be used as a starting point for your project.
+# components 
+and their corresponding GPIO pins, along with suggested part numbers for common suppliers like Amazon, AliExpress, or Digi-Key. These part numbers are examples and can be used as a starting point for your project.
 
 ### Components and GPIO Pins
 
