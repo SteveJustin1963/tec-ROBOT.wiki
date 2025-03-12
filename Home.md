@@ -423,7 +423,8 @@ void loop() {
 10. **Parallel Training**:
     - Mentioned the potential for parallel training to speed up the learning process.
 
-#  GPIO pins used in the provided Arduino code:
+#  GPIO pins 
+used in the provided Arduino code:
 
 ### Motor Pins
 - **Legs**: `2, 3, 4, 5, 6, 7`
